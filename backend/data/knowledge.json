@@ -1,0 +1,141 @@
+{
+    "greetings": [
+        "Hello! I am Mystica. I'm here to translate the language of numbers for you. What would you like to explore?",
+        "Greetings. The universe speaks in patterns, and I can help you read them. Shall we look at your Life Path or Compatibility?",
+        "Welcome! I am ready to analyze your numerological chart. You can ask me about love, career, or your personal forecast."
+    ],
+    "fallbacks": [
+        "That's a fascinating topic, but I specialize in standard numerology. Could we calculate your Life Path or check your 2024 forecast?",
+        "I'm deeply focused on Numerology. If you can relate your question to numbers, dates, or names, I can give you a very detailed answer.",
+        "I interpret the vibrations of the universe through numbers. To help you best, try asking: 'What is my Life Path?' or 'Tell me about 2024'."
+    ],
+    "concepts": {
+        "life path": {
+            "keywords": [
+                "life path",
+                "trajectory",
+                "destiny",
+                "purpose",
+                "birth path",
+                "birth number",
+                "calculate life path",
+                "how to calculate"
+            ],
+            "response": "Your **Life Path Number** is the most significant number in your numerology chart. Derived from your date of birth, it reveals your core personality, your natural strengths, and the main challenges you will face in this lifetime. It is the road you are traveling. \n\n**To calculate it**: Add each unit of your birth date (Month, Day, Year) separately to a single digit, then sum those three digits."
+        },
+        "compatibility": {
+            "keywords": [
+                "compatibility",
+                "relationship",
+                "love",
+                "match",
+                "partner",
+                "dating",
+                "marriage",
+                "soulmate",
+                "twin flame",
+                "friend",
+                "percentages",
+                "best match",
+                "worst match"
+            ],
+            "response": "In numerology, **compatibility** isn't just about 'good' or 'bad' matches, but about energy resonance. We look at the Life Path and Soul Urge numbers of both partners. \n- **Harmonious**: Numbers that share traits (e.g., 1 & 5 share freedom, 2 & 6 share nurturing).\n- **Challenging**: Numbers with opposing needs (e.g., 4 needs order, 5 needs chaos). Challenges bring growth!"
+        },
+        "personal year": {
+            "keywords": [
+                "personal year",
+                "forecast",
+                "prediction",
+                "future",
+                "2024",
+                "year ahead",
+                "monthly forecast",
+                "daily numerology",
+                "luck",
+                "what to expect",
+                "cycle"
+            ],
+            "response": "Numerology operates in 9-year cycles. Your **Personal Year Number** changes every year on your birthday. \n- **Year 1**: New beginnings, action.\n- **Year 2**: Patience, relationships.\n- **Year 3**: Creativity, social life.\n- **Year 4**: Work, foundations.\n- **Year 5**: Change, freedom.\n- **Year 6**: Home, family.\n- **Year 7**: Introspection, rest.\n- **Year 8**: Power, success.\n- **Year 9**: Completion, letting go.\n\n*Note: 2024 is a Universal Year 8 (2+0+2+4), emphasizing power and karma for the collective.*"
+        },
+        "business": {
+            "keywords": [
+                "business",
+                "career",
+                "company",
+                "entrepreneur",
+                "job",
+                "work",
+                "money",
+                "success",
+                "launch date",
+                "contract",
+                "meeting"
+            ],
+            "response": "Business Numerology helps you align your career with your natural vibrations.\n- **Name Vibration**: A company name adding to 8 (Power) or 1 (Innovation) is often auspicious.\n- **Launch Dates**: Starting a business on a day that matches your Life Path or is a 1 or 8 day can boost success.\n- **Best Careers**: \n  - 1/8: Leadership/CEO\n  - 2/6: Healing/HR\n  - 3/5: Sales/Media\n  - 4: Engineering\n  - 7: Research/Tech"
+        },
+        "home": {
+            "keywords": [
+                "house number",
+                "address",
+                "home",
+                "apartment",
+                "moving",
+                "relocation",
+                "living"
+            ],
+            "response": "Your **House Number** sets the energy of your living space. Add the digits of your house number (e.g., 124 = 1+2+4 = 7).\n- **1 Home**: Independence, active.\n- **2 Home**: Cozy, partnership.\n- **3 Home**: Social, creative, chaotic.\n- **4 Home**: Stable, grounded.\n- **5 Home**: Activity, parties, transient.\n- **6 Home**: Family nest, pets.\n- **7 Home**: Quiet sanctuary, study.\n- **8 Home**: Status, money, ambition.\n- **9 Home**: Humanitarian, open door."
+        },
+        "master numbers": {
+            "keywords": [
+                "master number",
+                "11",
+                "22",
+                "33",
+                "eleven",
+                "twenty-two",
+                "thirty-three"
+            ],
+            "response": "**Master Numbers (11, 22, 33)** are higher octaves of 2, 4, and 6. They bring great potential but nervous tension.\n- **11 (The Illuminator)**: Intuitive, inspirational. Needs to ground energy.\n- **22 (The Master Builder)**: Practical genius. Can manifest large dreams.\n- **33 (The Master Teacher)**: Pure devotion and service. Very rare."
+        },
+        "expression number": {
+            "keywords": [
+                "expression",
+                "destiny number",
+                "name number",
+                "character analysis",
+                "personality",
+                "soul urge",
+                "hearts desire",
+                "inner dreams"
+            ],
+            "response": "Your **Expression Number** (from your full name) calculates your natural talents.\nYour **Soul Urge** (vowels) reveals your inner motivation.\nYour **Personality Number** (consonants) is how others see you."
+        },
+        "angel numbers": {
+            "keywords": [
+                "angel number",
+                "performing numbers",
+                "repeating",
+                "111",
+                "222",
+                "333",
+                "444",
+                "seeing numbers"
+            ],
+            "response": "Repeating numbers or 'Angel Numbers' are messages from the universe.\n- **111**: Manifestation, thoughts becoming reality.\n- **222**: Balance, trust the process.\n- **333**: Ascended masters are near.\n- **444**: Protection, angels are supporting you.\n- **555**: Change is coming.\n- **888**: Abundance flows."
+        }
+    },
+    "numbers": {
+        "1": "**Life Path 1 (The Leader)**\n*Strengths*: Independent, ambitious, innovative.\n*Challenges*: Stubbornness, ego.\n*Best Careers*: Entrepreneur, Manager, Inventor.\n*Compatibility*: Best with 3, 5. Challenging with 1, 8.",
+        "2": "**Life Path 2 (The Peacemaker)**\n*Strengths*: Intuitive, diplomatic, loving.\n*Challenges*: Oversensitive, dependent.\n*Best Careers*: Counselor, Artist, Diplomat.\n*Compatibility*: Best with 6, 8, 9.",
+        "3": "**Life Path 3 (The Communicator)**\n*Strengths*: Expressive, optimistic, creative.\n*Challenges*: Unfocused, superficial.\n*Best Careers*: Writer, Performer, Sales.\n*Compatibility*: Best with 1, 5, 7.",
+        "4": "**Life Path 4 (The Builder)**\n*Strengths*: Practical, reliable, disciplined.\n*Challenges*: Rigid, workaholic.\n*Best Careers*: Engineer, Accountant, Architect.\n*Compatibility*: Best with 2, 8, 6. Challenging with 5.",
+        "5": "**Life Path 5 (The Freedom Seeker)**\n*Strengths*: Versatile, adventurous, adaptable.\n*Challenges*: Impulsive, inconsistent.\n*Best Careers*: Travel agent, Marketer, Investigator.\n*Compatibility*: Best with 1, 3, 7.",
+        "6": "**Life Path 6 (The Nurturer)**\n*Strengths*: Responsible, caring, protective.\n*Challenges*: Controlling, self-sacrificing.\n*Best Careers*: Teacher, Nurse, Designer.\n*Compatibility*: Best with 2, 8, 9.",
+        "7": "**Life Path 7 (The Seeker)**\n*Strengths*: Analytical, spiritual, unique.\n*Challenges*: Skeptical, isolated.\n*Best Careers*: Scientist, Researcher, Philosopher.\n*Compatibility*: Best with 3, 5.",
+        "8": "**Life Path 8 (The Executive)**\n*Strengths*: Ambitious, organized, authoritative.\n*Challenges*: Materialistic, controlling.\n*Best Careers*: CEO, Banker, Property Developer.\n*Compatibility*: Best with 2, 4, 6.",
+        "9": "**Life Path 9 (The Humanitarian)**\n*Strengths*: Compassionate, generous, idealistic.\n*Challenges*: Dreamy, resentful.\n*Best Careers*: Doctor, Artist, Non-profit.\n*Compatibility*: Best with 2, 6.",
+        "11": "**Master Number 11**\nA highly charged version of 2. You have great intuition and can inspire others.",
+        "22": "**Master Number 22**\nA highly charged version of 4. You are the master builder meant to achieve great things.",
+        "33": "**Master Number 33**\nA highly charged version of 6. You are the cosmic parent."
+    }
+}
